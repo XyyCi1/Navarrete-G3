@@ -20,6 +20,7 @@ Public Class Form1
             Exit Sub
         End If
 
+
         Dim cmd As New MySqlCommand("INSERT INTO patients (name, age, diagnosis, room_number) VALUES (@name, @age, @diagnosis, @room)", conn)
         cmd.Parameters.AddWithValue("@name", txtName.Text)
         cmd.Parameters.AddWithValue("@age", txtAge.Text)
